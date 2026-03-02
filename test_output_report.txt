@@ -1,0 +1,26 @@
+============================================================
+VIDEO SUMMARY REPORT
+============================================================
+
+TOP 3 KEY SCENES
+----------------------------------------
+
+1. 00:05 (Score: 2/10)
+   In this scene, a large, anthropomorphic rabbit stands in a lush, green meadow, appearing surprised or startled. The setting suggests a whimsical or fantastical world, possibly indicating a moment of discovery or an unexpected encounter for the character.
+
+2. 00:00 (Score: 1/10)
+   In this scene, a white dog is playfully rolling on the grass, surrounded by colorful flowers, suggesting a joyful and carefree moment in a natural setting.
+
+----------------------------------------
+NARRATIVE SUMMARY
+----------------------------------------
+In a whimsical world, a large anthropomorphic rabbit finds itself in a lush meadow, appearing startled or excited, perhaps encountering something unexpected. Earlier, a white dog revels joyfully in the same meadow, rolling playfully among colorful flowers, capturing a carefree moment of discovery and fun.
+
+============================================================
+
+Test Details:
+- Video: sample_video.mp4 (Big Buck Bunny sample)
+- Vision Model: qwen2.5vl:7b
+- Text Model: qwen2.5:7b
+- Frame Extraction: 1 frame every 5 seconds
+- Test Date: 2026-03-02
